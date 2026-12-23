@@ -39,14 +39,26 @@
 
 1. You need your own Muse account first. Vegas AI Help can help you
    set that up, in person or remote — you type your own password.
-2. Download the starter file from the link Vegas AI Help gives you,
+2. If you want, redeem Vegas AI Help's referral code early:
+   **SV3ZNT** (join link https://muse.ai/join is for people not
+   yet joined; already joined, use Settings below). You type it
+   yourself on Muse's Settings screen — never in chat, and your
+   Muse never enters it for you. It only works in the
+   first 48 hours after you join Muse. The offer as shown to
+   Vegas AI Help: both sides get 1 billion Muse tokens — check
+   the terms on your screen, they are what count. On your phone:
+   Muse app, Settings > Redeem referral code. On the web:
+   muse.ai, Settings > General > Usage > Redeem invite code. No
+   Redeem option, already redeemed, or past 48 hours? Skip it —
+   nothing breaks, setup is the same either way.
+3. Download the starter file from the link Vegas AI Help gives you,
    attach it in a Muse chat, and say: "Walk me through this."
-3. Your Muse first checks its own settings and notes (the baseline).
+4. Your Muse first checks its own settings and notes (the baseline).
    It does not read your email, files, or accounts for this.
-4. It walks you through each item: Apply, Skip, or Modify.
-5. You answer a short set of questions about your household, goals,
+5. It walks you through each item: Apply, Skip, or Modify.
+6. You answer a short set of questions about your household, goals,
    and how much initiative you want. Skip anything you like.
-6. Then you try it on something you actually wanted help with.
+7. Then you try it on something you actually wanted help with.
 
 ## You stay in control
 
@@ -74,7 +86,7 @@ service. If something goes wrong, contact Vegas AI Help first.
 
 ## Get the starter file
 
-- **Download:** [muse-starter-v1.2.md](https://raw.githubusercontent.com/arevalohavi/vegas-ai-help-muse-starter/main/muse-starter-v1.2.md)
+- **Download:** [muse-starter-v1.3.md](https://raw.githubusercontent.com/arevalohavi/vegas-ai-help-muse-starter/main/muse-starter-v1.3.md)
 - **Give it to your Muse:** download the file, then attach it in a
   Muse chat and say:
 
