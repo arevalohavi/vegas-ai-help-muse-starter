@@ -19,6 +19,8 @@
   your Muse only gets payments ready. Passwords never go in chat.
 - **Learning:** corrections are written down so they stick. Repeated
   jobs (like a weekly grocery list) become reusable patterns.
+- **Audit first (optional):** before setup, your Muse can look at how your files are organized — names and folders only, documents are not opened — and give you a one-page summary of top risks and quick wins. Nothing moves without your yes.
+- **Checked by a second model:** packs handed to clients are tested by a different AI model picking the work up mid-task from the files alone, so instructions do not depend on one model's habits.
 - **Improvements:** your Muse watches for Muse updates and better
   ways of working, then brings one short list now and then. For each
   idea you choose: Apply, Skip, or decide later. You set how often.
@@ -54,7 +56,10 @@
 3. Download the starter file from the link Vegas AI Help gives you,
    attach it in a Muse chat, and say: "Walk me through this."
 4. Your Muse first checks its own settings and notes (the baseline).
-   It does not read your email, files, or accounts for this.
+   It does not read your email, files, or accounts for this. Then,
+   only if you say yes, it can do the audit-first look at file
+   names and folders (about 15-25 minutes) and summarize top risks
+   and quick wins. Declining changes nothing.
 5. It walks you through each item: Apply, Skip, or Modify.
 6. You answer a short set of questions about your household, goals,
    and how much initiative you want. Skip anything you like.
@@ -86,7 +91,7 @@ service. If something goes wrong, contact Vegas AI Help first.
 
 ## Get the starter file
 
-- **Download:** [muse-starter-v1.3.md](https://raw.githubusercontent.com/arevalohavi/vegas-ai-help-muse-starter/main/muse-starter-v1.3.md)
+- **Download:** [muse-starter-v1.4.md](https://raw.githubusercontent.com/arevalohavi/vegas-ai-help-muse-starter/main/muse-starter-v1.4.md)
 - **Give it to your Muse:** download the file, then attach it in a
   Muse chat and say:
 
